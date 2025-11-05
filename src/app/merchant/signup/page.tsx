@@ -16,7 +16,7 @@ import { Input } from '@/components/ui/input';
 import { useToast } from '@/hooks/use-toast';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { Textarea } from '@/components/ui/textarea';
 
 const formSchema = z.object({
@@ -30,6 +30,8 @@ const formSchema = z.object({
 export default function MerchantSignupPage() {
   const { toast } = useToast();
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const plan = searchParams.get('plan') || 'Básico';
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -43,10 +45,10 @@ export default function MerchantSignupPage() {
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log('Dados de cadastro de lojista:', values);
+    console.log('Dados de cadastro de lojista:', { ...values, plan });
     toast({
       title: 'Cadastro de loja realizado com sucesso!',
-      description: 'Seu pedido de cadastro foi enviado para análise.',
+      description: `Seu pedido no plano ${plan} foi enviado para análise.`,
     });
     router.push('/auth/login');
   }
@@ -56,7 +58,7 @@ export default function MerchantSignupPage() {
       <Card className="w-full max-w-lg">
         <CardHeader className="text-center">
           <CardTitle>Cadastro de Lojista</CardTitle>
-          <CardDescription>Crie sua conta de parceiro e comece a vender.</CardDescription>
+          <CardDescription>Você está se cadastrando no plano <span className="font-bold text-primary">{plan}</span>.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>

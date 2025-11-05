@@ -94,8 +94,8 @@ export default function SignupPage() {
             </p>
              <p className="mt-2">
               É um lojista?{' '}
-              <Link href="/merchant/signup" className="font-medium text-primary hover:underline">
-                Cadastre sua loja aqui
+              <Link href="/pricing" className="font-medium text-primary hover:underline">
+                Veja nossos planos
               </Link>
             </p>
           </div>
