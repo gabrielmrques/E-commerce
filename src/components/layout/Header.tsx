@@ -92,7 +92,7 @@ export function Header() {
                         ))}
                     </nav>
                     <div className="mt-auto p-4 border-t">
-                        <Button asChild variant="outline" className="w-full">
+                        <Button asChild variant="outline" className="w-full" onClick={() => setIsMobileMenuOpen(false)}>
                             <Link href="/auth/login">Login</Link>
                         </Button>
                     </div>
