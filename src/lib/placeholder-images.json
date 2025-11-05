@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "A stylish and modern living room setup.",
+      "imageUrl": "https://images.unsplash.com/photo-1583329550487-0fa300a4cd1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjIzNzM4MDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern interior"
+    },
+    {
+      "id": "modern-chair",
+      "description": "A sleek and modern ergonomic office chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1762008985368-d39df07225fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZXJuJTIwY2hhaXJ8ZW58MHx8fHwxNzYyMjcxMzE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern chair"
+    },
+    {
+      "id": "wireless-headphones",
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "imageUrl": "https://images.unsplash.com/photo-1657223144998-e5aa4fa2db7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzYyMzgwOTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "ceramic-vase",
+      "description": "A minimalist ceramic vase for home decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1631125915732-b98f8774f675?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjZXJhbWljJTIwdmFzZXxlbnwwfHx8fDE3NjIzMzMwMjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic vase"
+    },
+    {
+      "id": "smart-watch",
+      "description": "A feature-rich smart watch with a modern design.",
+      "imageUrl": "https://images.unsplash.com/photo-1544117519-31a4b719223d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MjMxNzk3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "cotton-tshirt",
+      "description": "A plain, high-quality cotton t-shirt.",
+      "imageUrl": "https://images.unsplash.com/photo-1576417677416-6ca3adfb5435?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aGl0ZSUyMHQtc2hpcnR8ZW58MHx8fHwxNzYyMzM0MDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white t-shirt"
+    },
+    {
+      "id": "leather-backpack",
+      "description": "A stylish and durable leather backpack.",
+      "imageUrl": "https://images.unsplash.com/photo-1594300418249-eebf1858e9b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsZWF0aGVyJTIwYmFja3BhY2t8ZW58MHx8fHwxNzYyMzgwOTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather backpack"
+    },
+    {
+      "id": "table-lamp",
+      "description": "A modern LED table lamp.",
+      "imageUrl": "https://images.unsplash.com/photo-1551380701-5dd33d5b5d06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0YWJsZSUyMGxhbXB8ZW58MHx8fHwxNzYyMzE1MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table lamp"
+    },
+    {
+      "id": "running-shoes",
+      "description": "Comfortable and lightweight running shoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1602190420103-683df5093e86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVubmluZyUyMHNob2VzfGVufDB8fHx8MTc2MjI5NzYxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running shoes"
+    },
+    {
+      "id": "about-us-banner",
+      "description": "A team of creative professionals collaborating.",
+      "imageUrl": "https://images.unsplash.com/photo-1603201667230-bd139210db18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcmVhdGl2ZSUyMHRlYW18ZW58MHx8fHwxNzYyMzUwODk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative team"
+    },
+    {
+      "id": "contact-banner",
+      "description": "A modern office desk with a laptop and coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1519219788971-8d9797e0928e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvZmZpY2UlMjBkZXNrfGVufDB8fHx8MTc2MjMyMzI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office desk"
+    }
+  ]
 }
