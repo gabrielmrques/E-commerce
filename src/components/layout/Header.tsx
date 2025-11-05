@@ -60,8 +60,8 @@ export function Header() {
               </Badge>
             )}
           </Button>
-          <Button variant="outline" size="sm" className="hidden sm:inline-flex">
-            Login
+          <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex">
+            <Link href="/auth/login">Login</Link>
           </Button>
 
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
@@ -92,8 +92,8 @@ export function Header() {
                         ))}
                     </nav>
                     <div className="mt-auto p-4 border-t">
-                        <Button variant="outline" className="w-full">
-                            Login
+                        <Button asChild variant="outline" className="w-full">
+                            <Link href="/auth/login">Login</Link>
                         </Button>
                     </div>
                 </div>
